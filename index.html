@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FATE – Find your way</title>
+  <meta name="description"
+    content="FATE helps you decide. Enter your choices, let the app map them to signs around you, and follow the path that feels right.">
+  <meta name="keywords" content="FATE app, decision app, choice helper, serendipity app, React Native, Expo">
+  <meta property="og:title" content="FATE – Find your way">
+  <meta property="og:description" content="Turn indecision into adventure.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://<your-username>.github.io/fate">
+  <meta property="og:image" content="https://<your-username>.github.io/fate/assets/og-image.png">
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="preload" as="image" href="assets/hero-bg.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="FATE Home">
+      <span class="logo">FATE</span>
+    </a>
+    <nav class="nav">
+      <a href="#how">How it works</a>
+      <a href="#features">Features</a>
+      <a href="#screens">Screens</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn primary" href="#cta">Get the app</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-label="Introduction">
+      <div class="hero__bg" role="img" aria-label="Cosmic background"></div>
+      <div class="hero__content container">
+        <h1>Find your way</h1>
+        <p>Type your options. FATE maps them to sights around you—and nudges you toward a choice.</p>
+        <div class="cta-row">
+          <a class="btn primary" href="#cta">Get the app</a>
+          <a class="btn ghost" href="#how">See how it works</a>
+        </div>
+        <div class="trust">
+          <span>No accounts</span> • <span>Private by design</span> • <span>Built with Expo</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="how" class="section container">
+      <h2>How it works</h2>
+      <div class="steps">
+        <div class="step">
+          <div class="num">1</div>
+          <h3>Enter choices</h3>
+          <p>List up to three possibilities—<em>Sushi</em>, <em>Ramen</em>, <em>Tacos</em>—or anything you’re deciding.
+          </p>
+        </div>
+        <div class="step">
+          <div class="num">2</div>
+          <h3>Let FATE map them</h3>
+          <p>FATE translates your choices into nearby “signs” based on place type. You’ll see clear pairings like
+            <strong>Sushi → Neon koi</strong>.
+          </p>
+        </div>
+        <div class="step">
+          <div class="num">3</div>
+          <h3>Follow a sign</h3>
+          <p>Tap a pairing to continue the journey—or pick <em>Not Fated</em> if none of the signs match.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section alt">
+      <div class="container features">
+        <div class="feature">
+          <h3>Serendipity engine</h3>
+          <p>Smart mapping that turns environment cues into playful guidance.</p>
+        </div>
+        <div class="feature">
+          <h3>Decision trail</h3>
+          <p>See your previous selections in a session to understand your path.</p>
+        </div>
+        <div class="feature">
+          <h3>Respectful privacy</h3>
+          <p>Location stays on-device for mapping; we don’t sell personal data.</p>
+        </div>
+        <div class="feature">
+          <h3>Quick start</h3>
+          <p>One tap from welcome to typing—no signups or tutorials required.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="screens" class="section container">
+      <h2>App screens</h2>
+      <div class="carousel-drag">
+        <img src="assets/tutorial1.jpeg" alt="Welcome screen of FATE" class="carousel-item">
+        <img src="assets/tutorial2.jpeg" alt="Choices screen" class="carousel-item">
+        <img src="assets/tutorial3.jpeg" alt="Mapping result" class="carousel-item">
+        <img src="assets/tutorial4.jpeg" alt="Decision trail" class="carousel-item">
+      </div>
+    </section>
+
+    <section id="faq" class="section alt">
+      <div class="container faq">
+        <h2>FAQ</h2>
+        <details>
+          <summary>Does FATE track me?</summary>
+          <p>FATE requests location only to classify your current place type (e.g., “shopping mall”) and to map signs.
+            We don’t store your exact coordinates.</p>
+        </details>
+        <details>
+          <summary>What if I don’t grant location?</summary>
+          <p>No problem. FATE falls back to a general area so you can still play.</p>
+        </details>
+        <details>
+          <summary>Is there a cost?</summary>
+          <p>Core features are free; optional rewarded ads unlock extra guidance.</p>
+        </details>
+        <details>
+          <summary>Which platforms are supported?</summary>
+          <p>iOS and Android via Expo React Native.</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="cta" class="section container">
+      <div class="cta-card">
+        <h2>Ready to let FATE decide?</h2>
+        <p>Download the app and take the first step.</p>
+        <div class="cta-row">
+          <!-- Replace with real store links when ready -->
+          <a class="store-badge" href="#" aria-label="App Store coming soon">App Store (soon)</a>
+          <a class="store-badge" href="#" aria-label="Google Play coming soon">Google Play (soon)</a>
+          <a class="btn ghost" href="privacy.html">Privacy</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="logo">FATE</div>
+        <p class="tiny">© <span id="year"></span> FATE. All rights reserved.</p>
+      </div>
+      <nav class="footer-links">
+        <a href="#how">How it works</a>
+        <a href="#features">Features</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
